@@ -23,7 +23,7 @@ public class SushiTester {
       baseRoll.setFilling(crab);
       
       System.out.println(baseRoll.toString());
-      
+      sushiCounter;    
       
       
    }

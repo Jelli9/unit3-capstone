@@ -22,8 +22,7 @@ public class SushiTester {
       baseRoll.setPrice(18.50);
       baseRoll.setFilling(crab);
       
-      System.out.println(baseRoll.toString());
-      sushiCounter;    
+      System.out.println(baseRoll.toString());    
       
       
    }
